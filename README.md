@@ -4,7 +4,7 @@
 
 A terminal clock showing local time and daily progress as a code snippet.
 
-[官网](https://www.thewyj.uk/) · [GitHub](https://github.com/WYJ0904/code-clock) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
+[官网](https://thewyj.uk/) · [GitHub](https://github.com/WYJ0904/code-clock) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
 
 ## 使用与验证
 
